@@ -241,6 +241,4 @@ Releases には、MCP に対応したほかのアプリ（LM Studio など）で
 
 日本インフラクタル株式会社 メール：info@nihon-infractal.com
 
-info@nihon-infractal.com
-
 © 日本インフラクタル株式会社
